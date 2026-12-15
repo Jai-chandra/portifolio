@@ -505,3 +505,22 @@ span {
     width: 100%;
   }
 }
+#experience {
+  background: #081b29;
+}
+
+#education {
+  background: #1f242d;
+}
+
+#category {
+  background: #081b29;
+}
+
+#portfolio {
+  background: #1f242d;
+}
+
+#certifications {
+  background: #081b29;
+}
